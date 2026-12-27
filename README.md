@@ -1,2 +1,8 @@
-# codveda-web-development-internship-level-1-task-1
-Multi-page responsive static website (Ceylon Roast) built with HTML5 and CSS3 for Codveda Technologies Web Development Internship Level 1 - Task 1.
+# Ceylon Roast — Codveda Task 1
+
+Multi-page responsive static website built with semantic HTML5 and modern CSS3 (custom properties, glassmorphism header, CSS Grid/Flexbox, and media queries) for the Codveda Technologies Web Development Internship.
+
+## Pages
+- `index.html` — Hero, signature offerings, and navigation
+- `about.html` — Roastery overview and design notes
+- `contact.html` — Contact details and inquiry form
